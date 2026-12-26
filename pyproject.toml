@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "text-burstiness-perplexity-stats"
+version = "1.0.0"
+description = "Transparent style statistics for text: sentence-length burstiness, TTR, lexical density, n-gram repetition, entropy and Flesch readability. Not an AI detector."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "blureshot" }]
+keywords = ["stylometry", "burstiness", "readability", "type-token ratio", "text statistics", "editing"]
+classifiers = ["Programming Language :: Python :: 3", "Topic :: Text Processing :: Linguistic", "Environment :: Console"]
+
+[project.urls]
+Homepage = "https://github.com/blureshot/text-burstiness-perplexity-stats"
+
+[project.scripts]
+text-stats = "text_stats:main"
+
+[tool.setuptools]
+py-modules = ["text_stats"]
