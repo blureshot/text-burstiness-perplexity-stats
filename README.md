@@ -6,7 +6,7 @@ It is meant for editors, content teams and writers who want numbers to talk abou
 
 **This is not an AI detector.** The tool reports descriptive statistics. It does not classify a text, does not estimate who or what wrote it, and its output should not be used as evidence of authorship. Human writing can be uniform and machine writing can be varied.
 
-Python 3.9+, standard library only, one file, no network access.
+Python 3.10+, standard library only, one file, no network access.
 
 ## Install
 

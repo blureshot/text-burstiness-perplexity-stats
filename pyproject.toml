@@ -8,7 +8,7 @@ version = "1.0.0"
 description = "Transparent style statistics for text: sentence-length burstiness, TTR, lexical density, n-gram repetition, entropy and Flesch readability. Not an AI detector."
 readme = "README.md"
 license = "MIT"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "blureshot" }]
 keywords = ["stylometry", "burstiness", "readability", "type-token ratio", "text statistics", "editing"]
 classifiers = ["Programming Language :: Python :: 3", "Topic :: Text Processing :: Linguistic", "Environment :: Console"]
